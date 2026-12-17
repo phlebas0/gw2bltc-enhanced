@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "GW2BLTC Enhancer",
+  "version": "0.3.0",
+  "description": "A Chrome extension that transforms GW2BLTC into a split-pane GUI with more convenient price and ROI charts, bulk profitability calculations, and saveable filter presets.",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.gw2bltc.com/*",
+        "https://gw2bltc.com/*"
+      ],
+      "js": [
+        "core.js",
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.gw2bltc.com/*",
+        "https://gw2bltc.com/*"
+      ],
+      "js": [
+        "chart-bridge.js"
+      ],
+      "world": "MAIN",
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}

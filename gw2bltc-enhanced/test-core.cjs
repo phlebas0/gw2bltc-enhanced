@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),C=require('./core.js');
+for(const [s,v] of [['2 10 64',21064],['2g 10s 64c',21064],['-20 96',-2096],['−1',-1],['8',8],['1,000',1000],['—',null],['bad',null],['0',0],['2 93',293]])assert.equal(C.coin(s),v,s);
+assert.equal(C.num('1,234'),1234);assert.equal(C.num('-10.5%'),-10.5);assert.equal(C.num('—'),null);assert.equal(C.fmt(-21064),'−2g 10s 64c');assert.equal(C.calc(2400,3400,250).profit,122500);assert.equal(C.calc(0,3400),null);assert.deepEqual(C.quantities('1, 10; 50 250 10 -4 bad'),[1,10,50,250]);assert.equal(C.validBounds(null,1,''),false);console.log('Core tests passed');
