@@ -11,8 +11,7 @@ A Chrome extension that transforms GW2BLTC into a split-pane GUI with more conve
 ## Usage
 Select any item in the market table to display its historical prices and profitability in the side panel. 
 
-
-## Technical details
+## Tech
 The extension is built using vanilla JavaScript, CSS and Chrome's Manifest V3 extension framework.
 It operates directly on GW2BLTC's existing webpage.
 Preferences and filter presets are stored locally using Chrome's storage API.
